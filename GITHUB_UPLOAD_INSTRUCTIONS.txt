@@ -1,0 +1,15 @@
+GITHUB UPLOAD - EASY MODE
+
+Repository:
+https://github.com/IslamSaqer/Applied-Data-Science-Capstone
+
+1. Open this ZIP and click Extract All.
+2. Open the repository URL above in your browser.
+3. Click Add file -> Upload files.
+4. Select ALL files from the extracted folder (Ctrl+A) and drag them into GitHub.
+5. Scroll down and click Commit changes.
+
+IMPORTANT:
+- Upload the extracted FILES, not the ZIP itself.
+- Keep the repository Public.
+- After the commit finishes, verify README.md and the .ipynb files are visible on the main repository page.
